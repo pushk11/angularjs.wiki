@@ -60,7 +60,30 @@ templateUrl will look for the template file as per the path set above.
 `}]);`
 
 <br><br>
-In the code, we have written the code for controller which controls the beh
+In the code above, the controller which controls the behavior in View using ng-controller directive in template demo.html. Here is the code below which is affected by the controller "demoController1"
+<br><br>
+`<div class="container" ng-controller="demoController1">`
+		`<div style="color:red">{{areaOne}}</div>`
+		`<div><input type="text" ng-model="searchText" /></div>`
+		
+		`<table border="5" style="padding:2;width:400px;">`
+			`<tr>`
+				`<th>Name</td>`
+				`<th>Age</td>`
+			`</tr>`
 
+			`<tr ng-repeat="v in arr | filter:searchText">`
+				`<td>{{v.Name}}</td>`
+				`<td>{{v.Age}}</td>`
+			`</tr>`
+		`</table>`
+	`</div>`
 
+<br>
+{{}} is called Angularjs expression. In controller, we have initialized this $scope.areaOne variable and same is evaluated using angularjs expression as {{areaOne}}. In angular, you have to use $scope object to interact with View. Also, you see in controller, we have $scope.arr array object which has data to be viewed in demo. Angular provides ng-repeat directive to iterate array (like for loop in Java, PHP, Java Script etc) as shown above (for more info about ng-repeat - https://docs.angularjs.org/api/ng/directive/ngRepeat).
+<br>
+ng-repeat directive repeats the html element itself. It means that if you have used ng-repeat in div element, then it will repeat same < div > till the end of array length.
+
+<br>
+ng-model="searchText" is being used in Filtering. Whatever you input in searchText model, it will search in $scope.arr array object and will narrow down the list instantly.
 
