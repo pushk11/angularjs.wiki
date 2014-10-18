@@ -24,6 +24,9 @@ https://docs.angularjs.org/guide/module
 https://docs.angularjs.org/guide/directive 
 
 ## Example
+Please open the Code base here https://github.com/pushk11/angularjs.
+
+in index.html file, the ng-view directive is responsible to show the result by Angular code.
 > < div ng-view > < / div >
 
 
