@@ -23,6 +23,9 @@ https://docs.angularjs.org/guide/module
 * Directives - Directives in Angularjs is to change the behavior of DOM. Some in-built but useful directives are ng-app, ng-controller, ng-bind, ng-view, ng-repeat, ng-model, ng-class, ng-show, ng-hide etc. You can create your own custom directives as well. 
 https://docs.angularjs.org/guide/directive 
 
+## Example
+> < div ng-view > < / div >
+
 
 
 
