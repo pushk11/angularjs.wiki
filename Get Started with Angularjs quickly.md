@@ -87,3 +87,9 @@ ng-repeat directive repeats the html element itself. It means that if you have u
 <br>
 ng-model="searchText" is being used in Filtering. Whatever you input in searchText model, it will search in $scope.arr array object and will narrow down the list instantly.
 
+I hope you might have got an idea by now how to get started.
+
+Further, you can learn on Forms in Angularjs using https://docs.angularjs.org/guide/forms and use AJAX https://docs.angularjs.org/api/ng/service/$http. For Ajax, you will have to use $http in-built object of Angularjs.
+
+
+
