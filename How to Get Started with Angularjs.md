@@ -91,7 +91,12 @@ I hope you might have got an idea by now how to get started.
 
 Further, you can learn on Forms in Angularjs using https://docs.angularjs.org/guide/forms and use AJAX https://docs.angularjs.org/api/ng/service/$http. For Ajax, you will have to use $http in-built object of Angularjs.
 
-You can also try this 20 minutes video on Angularjs. https://www.youtube.com/watch?v=tnXO-i7944M
+<br>
+### Important Links:<br>
+Must watch 20 minutes video on Angularjs. https://www.youtube.com/watch?v=tnXO-i7944M<br>
+Must read to understand the Angularjs Architecture http://www.slideshare.net/EyalV/angularjs-architecture
+
+
 
 
 
