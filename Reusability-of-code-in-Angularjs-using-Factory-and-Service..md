@@ -47,16 +47,11 @@ commonApp.service("httpService", ['$http', function(http) {
 
 To use Common Module, I have added the reference in app.js as dependency.
 
-`
-var app = angular.module('mainModule',['ngRoute','commonModule']);
-
-`
+`var app = angular.module('mainModule',['ngRoute','commonModule']);`
 
 To use httpService in Controller
 
-`
-app.controller("demoController1", ['$scope', 'displayDate', 'httpService', function($scope, displayDate, http) {
-`
+`app.controller("demoController1", ['$scope', 'displayDate', 'httpService', function($scope, displayDate, http) {`
 
 Now make http call like below.
 
