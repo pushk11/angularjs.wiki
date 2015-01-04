@@ -67,3 +67,20 @@ http.send(url, jQuery.param(data), callback );`
 
 
 # Factory
+In common_modules.js, please look at the code below.
+
+`commonApp.factory("displayDate", [ '$http', function($http) {
+	return {
+		formatDate: function(dateStr) {
+			// format date code goes here
+			var formattedDate = dateStr;
+			return "Today's Date: " + formattedDate;
+		},
+	}
+}]);`
+
+In controller, you can use it same as service.
+
+`$scope.todayDate = displayDate.formatDate(new Date());`
+
+
