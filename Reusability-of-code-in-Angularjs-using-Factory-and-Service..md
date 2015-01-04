@@ -1,5 +1,8 @@
 I hope that you have already read my previous wiki "How to Get Started with Angularjs" https://github.com/pushk11/angularjs/wiki/How-to-Get-Started-with-Angularjs.
-In this wiki, you will learn how to use Service and Factory in Angularjs. We can put the common functionality all together in either Factory or Service as per need, further, you can add them as dependency in Angular Module. (Ref. URL for Angular Factory https://docs.angularjs.org/guide/providers and Angular Service https://docs.angularjs.org/guide/services)
+
+In this wiki, you will learn how to use Service and Factory in Angularjs. We can put the common functionality all together in either Factory or Service as per need, further, you can add them as dependency in Angular Module. 
+
+(Ref. URL for Angular Factory https://docs.angularjs.org/guide/providers and Angular Service https://docs.angularjs.org/guide/services)
 
 ### Please download the complete code from here. https://github.com/pushk11/angularjs
 # Angularjs Service
