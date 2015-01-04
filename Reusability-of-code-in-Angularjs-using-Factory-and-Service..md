@@ -66,7 +66,7 @@ http.send(url, jQuery.param(data), callback );`
 
 
 
-# Factory
+# Angularjs Factory
 In common_modules.js, please look at the code below.
 
 `commonApp.factory("displayDate", [ '$http', function($http) {
@@ -79,8 +79,15 @@ In common_modules.js, please look at the code below.
 	}
 }]);`
 
-In controller, you can use it same as service.
+To use displayDate factory in Controller
+
+`app.controller("demoController1", ['$scope', 'displayDate', 'httpService', function($scope, displayDate, http) {`
+
+
+In controller, you can call it like below.
 
 `$scope.todayDate = displayDate.formatDate(new Date());`
 
+
+***
 
