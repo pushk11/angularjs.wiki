@@ -47,16 +47,22 @@ commonApp.service("httpService", ['$http', function(http) {
 
 To use Common Module, I have added the reference in app.js as dependency.
 
-`var app = angular.module('mainModule',['ngRoute','commonModule']);`
+`
+var app = angular.module('mainModule',['ngRoute','commonModule']);
+
+`
 
 To use httpService in Controller
 
-`app.controller("demoController1", ['$scope', 'displayDate', 'httpService', function($scope, displayDate, http) {`
+`
+app.controller("demoController1", ['$scope', 'displayDate', 'httpService', function($scope, displayDate, http) {
+`
 
 Now make http call like below.
 
 define callback like this.
-`var callback = {
+`
+var callback = {
 		success: function(response) {
 			$scope.arr = response;
 		},
@@ -68,19 +74,21 @@ define callback like this.
 			console.log('Exception catched' + e);
 			$scope.error = "Exception: " + e;
 		}
-	};`
+	};
+`
 
-`var url = ""; // set Server URL
+`
+var url = ""; // set Server URL
 var data = {}; // post data
 //console.log(jQuery.param(data)); // jQuery.param will create Query String
-http.send(url, jQuery.param(data), callback );`
-
-
+http.send(url, jQuery.param(data), callback );
+`
 
 # Angularjs Factory
 In common_modules.js, please look at the code below.
 
-`commonApp.factory("displayDate", [ '$http', function($http) {
+`
+commonApp.factory("displayDate", [ '$http', function($http) {
 	return {
 		formatDate: function(dateStr) {
 			// format date code goes here
@@ -88,16 +96,21 @@ In common_modules.js, please look at the code below.
 			return "Today's Date: " + formattedDate;
 		},
 	}
-}]);`
+}]);
+`
 
 To use displayDate factory in Controller
 
-`app.controller("demoController1", ['$scope', 'displayDate', 'httpService', function($scope, displayDate, http) {`
+`
+app.controller("demoController1", ['$scope', 'displayDate', 'httpService', function($scope, displayDate, http) {
+`
 
 
 In controller, you can call it like below.
 
-`$scope.todayDate = displayDate.formatDate(new Date());`
+`
+$scope.todayDate = displayDate.formatDate(new Date());
+`
 
 
 ***
