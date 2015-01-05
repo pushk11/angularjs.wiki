@@ -55,7 +55,7 @@ Set the dependency of httpService in Controller like below.
 
 Now make http call like below.
 
-define callback like this.
+define callback first like below.
 `
 var callback = {
 		success: function(response) {
