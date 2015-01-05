@@ -49,7 +49,7 @@ To use Common Module, I have added the reference in app.js as dependency.
 
 `var app = angular.module('mainModule',['ngRoute','commonModule']);`
 
-To use httpService in Controller
+Set the dependency of httpService in Controller like below.
 
 `app.controller("demoController1", ['$scope', 'displayDate', 'httpService', function($scope, displayDate, http) {`
 
@@ -93,7 +93,7 @@ commonApp.factory("displayDate", [ '$http', function($http) {
 }]);
 `
 
-To use displayDate factory in Controller
+Set the dependency of displayDate factory in Controller like below.
 
 `
 app.controller("demoController1", ['$scope', 'displayDate', 'httpService', function($scope, displayDate, http) {
