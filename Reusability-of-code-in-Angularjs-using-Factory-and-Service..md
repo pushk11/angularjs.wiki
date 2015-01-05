@@ -74,14 +74,9 @@ var callback = {
 
 `
 var url = ""; // set Server URL
-
 var data = {}; // post data
-
 //console.log(jQuery.param(data)); // jQuery.param will create Query String
-
-http.send(url, jQuery.param(data), callback );
-
-`
+http.send(url, jQuery.param(data), callback );`
 
 # Angularjs Factory
 In common_modules.js, please look at the code below.
