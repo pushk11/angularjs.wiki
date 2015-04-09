@@ -101,7 +101,7 @@ In Template file:
     `<div>This div will be replaced</div>`      
 `</div>`    
 
-directive.restrict = 'E'; it applies to HTML element, if we specify directive.restrict = 'AE'; then it will be applied on attribute. 
+directive.restrict = 'E'; it applies to HTML element, if we specify directive.restrict = 'AE'; then it will be applied on element attribute. 
 
 `<div my-dir>This will be replaced by MyDir</div>` will become `<div my-dir>My first directive</div>`
 
