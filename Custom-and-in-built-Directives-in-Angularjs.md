@@ -79,7 +79,9 @@ In Template file:
     `<div>This div will be replaced</div>`      
 `</div>`      
 
-In the code above, The directive <div> will look for all the div elements inside HTML document and will replace the text inside from the directive. `<div>This div will be replaced</div>` will become `<div>My first directive: Hi</div>`     
+In the code above, The directive <div> will look for all the div elements inside HTML document and will replace the text inside from the directive. `<div>This div will be replaced</div>` will become `<div>My first directive: Hi</div>`        
+
+***
 
 In JS file:     
 `  myapp = angular.module("myapp", []);  `      
@@ -104,4 +106,4 @@ directive.restrict = 'E'; it applies to HTML element, if we specify directive.re
 `<div my-dir>This will be replaced by MyDir</div>` will become `<div my-dir>My first directive</div>`
 
 
-
+[To know more](http://tutorials.jenkov.com/angularjs/custom-directives.html)
