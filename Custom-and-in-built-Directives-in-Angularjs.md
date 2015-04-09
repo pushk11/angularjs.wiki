@@ -39,7 +39,10 @@ It is preferable to use ngBind instead of {{ expression }} if a template is mome
       In Template: `<div ng-repeat="obj in arr">{{obj.name}}</div>`
 
 * ng-if : if conditional `$scope.show_register_form = true;` `<div id="registerFormDiv" ng-if="show_register_form">form fields here</div>`. if show_register_form is true then only, registerFormDiv div will be shown.
-* ng-show
-* ng-hide
-* ng-include
+* ng-show: `$scope.showIt= true;`    `<div ng-show="showIt">show me </div>`
 
+* ng-hide: `$scope.hideIt= true;`    `<div ng-hide="hideIt">Hide me </div>`
+
+* ng-include: `$scope.includeFooter = 'path/footer.html'; ` `<span ng-include="includeFooter"></span>`
+
+[To know about other In-built Directives](https://docs.angularjs.org/api/ng/directive/ngList)
