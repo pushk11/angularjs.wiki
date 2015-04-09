@@ -46,3 +46,62 @@ It is preferable to use ngBind instead of {{ expression }} if a template is mome
 * ng-include: `$scope.includeFooter = 'path/footer.html'; ` `<span ng-include="includeFooter"></span>`
 
 [To know about other In-built Directives](https://docs.angularjs.org/api/ng/directive/ngList)
+
+# Custom Directive
+
+AngularJS directives are what controls the rendering of the HTML inside an AngularJS application.
+
+### Directive Types
+
+You can implement the following types of directives:
+
+    Element directives
+    Attribute directives
+    CSS class directives
+    Comment directives
+
+### Creating Custom Directive
+In JS file:     
+`  myapp = angular.module("myapp", []);  `      
+`   myapp.directive('div', function() {  `           
+`  var directive = {};  `         
+`  directive.restrict = 'E'; /* restrict this directive to elements */ `         
+
+`    directive.template = "My first directive: {{textToInsert}}";   `       
+`    return directive;  `      
+`   });  `      
+`    myapp.controller('MyController', [$scope, function($scope) { `
+`       $scope.textToInsert = "Hi";`          
+`  })    `   
+
+In Template file:        
+` <div ng-controller="MyController" > `      
+    `<div>This div will be replaced</div>`      
+`</div>`      
+
+In the code above, The directive <div> will look for all the div elements inside HTML document and will replace the text inside from the directive. `<div>This div will be replaced</div>` will become `<div>My first directive: Hi</div>`     
+
+In JS file:     
+`  myapp = angular.module("myapp", []);  `      
+`   myapp.directive('myDir', function() {  `           
+`  var directive = {};  `         
+`  directive.restrict = 'AE'; /* restrict this directive to elements */ `         
+
+`    directive.template = "My first directive";   `       
+`    return directive;  `      
+`   });  `      
+`    myapp.controller('MyController', [$scope, function($scope) { `
+`       $scope.textToInsert = "Hi";`          
+`  })    `   
+
+In Template file:        
+` <div ng-controller="MyController" > `      
+    `<div>This div will be replaced</div>`      
+`</div>`    
+
+directive.restrict = 'E'; it applies to HTML element, if we specify directive.restrict = 'AE'; then it will be applied on attribute. 
+
+`<div my-dir>This will be replaced by MyDir</div>` will become `<div my-dir>My first directive</div>`
+
+
+
