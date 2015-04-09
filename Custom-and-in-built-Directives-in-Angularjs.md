@@ -8,11 +8,31 @@ Ref URL: [Directive More Info](https://docs.angularjs.org/guide/directive)
 
 # In-built Directives
 
-* ng-app
-* ng-view
-* ng-model
-* ng-bind
-* ng-src
+* ng-app : The ngApp is a directive that designates the root element ($rootScope) of the application. Only one ng-app can be there per HTML document (To add multiple, use angular.boostrap). If you do not specify ng-app then angular compiler ($compile) will not compile HTML document, in other words, angular code will not work at all.
+
+in js file:    `var app = angular.module('myFirstApp', []);`   
+in template file:    `<html ng-app="myFirstApp">`   or     `<div ng-app="myFirstApp"></div>`   
+
+* ng-view : ngView is a directive that complements the $route service by including the rendered template of the current route into the main layout (index.html) file. Every time the current route changes, the included view changes with it according to the configuration of the $route service.
+    `<div ng-view></div>`   
+
+* ng-model: The ngModel directive binds an input, select, textarea (or custom form control) to a property on the scope using NgModelController, which is created and exposed by this directive.
+
+   in Template: ` <div ng-controller="myController"><input type="text" name="first_name" ng-model="first_name" />  {{first_name}} </div> `     
+   in Js file angular controller: 
+      `app.controller('myController', [$scope, function($scope) {`
+           `console.log($scope.first_name);`
+           `$scope.first_name='Tom';`
+`}]);`
+
+This is also called two ways binding. The first_name (Tom) is assigned from Controller to View and then from View (as soon as you type in first_name input box) to Controller.
+
+* ng-bind: The ngBind attribute tells Angular to replace the text content of the specified HTML element with the value of a given expression, and to update the text content when the value of that expression changes.
+     `<span>{{first_name}}</span>`      or      `<span ng-bind="first_name"></span>`      
+
+It is preferable to use ngBind instead of {{ expression }} if a template is momentarily displayed by the browser in its raw state before Angular compiles it. Since ngBind is an element attribute, it makes the bindings invisible to the user while the page is loading. {{ expression }} will show how the value is being changed while compiling (like loading.. loaded) but ng-bind will show the final value (only loaded).
+
+* ng-src:    `<img src="{{url}}" />`  will not work right but this will work `<img ng-src="{{url}}" />`. The reason is that ng-src will wait till $compile compiles the doc completely.
 * ng-repeat
 * ng-if
 * ng-show
