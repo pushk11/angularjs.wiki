@@ -33,8 +33,13 @@ This is also called two ways binding. The first_name (Tom) is assigned from Cont
 It is preferable to use ngBind instead of {{ expression }} if a template is momentarily displayed by the browser in its raw state before Angular compiles it. Since ngBind is an element attribute, it makes the bindings invisible to the user while the page is loading. {{ expression }} will show how the value is being changed while compiling (like loading.. loaded) but ng-bind will show the final value (only loaded).
 
 * ng-src:    `<img src="{{url}}" />`  will not work right but this will work `<img ng-src="{{url}}" />`. The reason is that ng-src will wait till $compile compiles the doc completely.
-* ng-repeat
-* ng-if
+
+* ng-repeat: To render same html element till array length. `<div ng-repeat="(key, value) in myObj"> ... </div>`
+        In Controller: `$scope.arr = [{name: "Tom"}, {name: "Smith"}, {name: "Adam"}];`     
+      In Template: `<div ng-repeat="obj in arr">{{obj.name}}</div>`
+
+* ng-if : if conditional `$scope.show_register_form = true;` `<div id="registerFormDiv" ng-if="show_register_form">form fields here</div>`. if show_register_form is true then only, registerFormDiv div will be shown.
 * ng-show
 * ng-hide
 * ng-include
+
