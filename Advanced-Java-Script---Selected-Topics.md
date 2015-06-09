@@ -74,7 +74,22 @@
 
 `});`
 
+# Delete object attribute reference
+Delete keyword does not delete the variable but the attribute reference.
 
+`var carName = {x: "TATA", y : "Nestle"};`
+
+`delete(carName.x); // TATA will be deleted`
+
+`alert(carName.x); // will show Undefined`
+
+However, it will not delete the variable.
+
+`var carName = {x: "TATA", y : "Nestle"};`
+
+`delete(carName);`
+
+`alert(carName.x);`
 
 
  
