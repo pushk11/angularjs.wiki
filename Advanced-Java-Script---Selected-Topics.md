@@ -73,6 +73,29 @@
   `}`
 
 `});`
+# Closure
+A closure is a function which has access to parent scope like below.
+
+`var closure = function(x) {`
+
+    `var n = 5; // parent scope`
+
+    `var cal = function(m) { // child scope`
+
+       `//child has access to parent scope`
+
+        `return n*m;`
+
+    `}`
+
+    `return cal(x);    `
+
+`}`
+
+`var k = closure(10);`
+
+`alert(k);`
+
 
 # Delete keyword
 Delete keyword does not delete the variable but deletes the property.
@@ -128,6 +151,5 @@ If you want all variables to be declared then use "use strict" mode. Javascript 
     `alert('I am finally');`
 
 `}`
-
 
 
