@@ -74,8 +74,8 @@
 
 `});`
 
-# Delete object attribute reference
-Delete keyword does not delete the variable but the attribute reference.
+# Delete keyword
+Delete keyword does not delete the variable but deletes the property.
 
 `var carName = {x: "TATA", y : "Nestle"};`
 
@@ -91,5 +91,43 @@ However, it will not delete the variable.
 
 `alert(carName.x);`
 
+[More Info on Delete](g_b = 1; //create without var, g_b is a property  delete g_b; //return true console.log(g_b); //error, g_b is not defined)
 
+# Use Strict
+
+If you want all variables to be declared then use "use strict" mode. Javascript will throw Reference Error if variable exists without var keyword.
+
+`"use strict";`
+
+`v = 1; // will throw reference error`
+
+
+# Try, Catch, Finally, Throw
  
+* The try statement allows you to define a block of code to be tested for errors while it is being executed.
+* The catch statement allows you to define a block of code to be executed, if an error occurs in the try block.
+* The finally statement lets you execute code, after try and catch, regardless of the result. 
+* The throw statement allows you to create a custom error.
+
+`var b = '45rr';`
+
+`try {`
+
+    `if (isNaN(b)) {`
+
+        `throw ' NOT numeric';`
+
+    `}`
+
+`} catch(err) {`
+
+    `alert('the number is ' + err);`
+
+`} finally {`
+
+    `alert('I am finally');`
+
+`}`
+
+
+
