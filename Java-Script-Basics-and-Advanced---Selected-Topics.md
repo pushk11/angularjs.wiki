@@ -163,3 +163,15 @@ In other words; a variable can be used before it has been declared.
 `elem.innerHTML = x;                     // Display x in the element`
 
 `var x; // Declare x`
+
+# Two ways to access JSON object property
+
+`var student = {'id' : 1, 'name' : 'PK'};`
+
+`// Method 1 - to access json object property`
+
+`alert(student.id);`
+
+`// Method 2 - to access json object property`
+
+`alert(student["id"]);`
