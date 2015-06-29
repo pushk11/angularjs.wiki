@@ -175,3 +175,13 @@ In other words; a variable can be used before it has been declared.
 `// Method 2 - to access json object property`
 
 `alert(student["id"]);`
+
+# Arrow functions
+
+* older way 
+
+`var a = function(x) { return x+5;}`
+
+* Arrow function ES6
+
+`var a = x => x+5;`
