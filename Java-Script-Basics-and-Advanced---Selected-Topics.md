@@ -176,7 +176,7 @@ In other words; a variable can be used before it has been declared.
 
 `alert(student["id"]);`
 
-# Arrow functions
+# Arrow functions in ECMAScript 6
 
 * older way 
 
@@ -185,3 +185,6 @@ In other words; a variable can be used before it has been declared.
 * Arrow function ES6
 
 `var a = x => x+5;`
+
+[More on Arrow Functions](http://www.javascriptkit.com/javatutors/javascriptarrowfunctions2.shtml)
+Note: Arrow function code works in Firefox not in Chrome.
