@@ -188,3 +188,17 @@ In other words; a variable can be used before it has been declared.
 
 [More on Arrow Functions](http://www.javascriptkit.com/javatutors/javascriptarrowfunctions2.shtml)
 Note: Arrow function code works in Firefox not in Chrome.
+
+# Local Storage
+
+When building more complex JavaScript applications that run in a user’s browser it’s very useful to be able to store information in the browser, so that the information can be shared across different pages and browsing sessions.
+
+In the recent past this would have only been possible with cookies - text files saved to a user’s computer - but the way of managing these with JavaScript was not good. Now there’s a new technology called local storage that does a similar thing, but with an easier-to-use interface.
+
+`localStorage.setItem('user', JSON.stringify({`
+    `username: 'htmldog',`
+    `api_key: 'abc123xyz789'`
+`}));`
+
+
+`var user = JSON.parse(localStorage.getItem('user'));`
