@@ -202,3 +202,27 @@ In the recent past this would have only been possible with cookies - text files 
 
 
 `var user = JSON.parse(localStorage.getItem('user'));`
+
+# this in javascript
+
+We use this similar to the way we use pronouns in natural languages like English and French. We write, “John is running fast because he is trying to catch the train.” Note the use of the pronoun “he.” We could have written this: “John is running fast because John is trying to catch the train.” We don’t reuse “John” in this manner. In a similar graceful manner, in JavaScript, we use the this keyword as a shortcut, a referent; it refers to an object; that is, the subject in context, or the subject of the executing code. Consider this example:
+
+`var person = {`
+
+    `firstName: "Penelope",`
+
+    `lastName: "Barrymore",`
+
+    `fullName: function () {`
+
+        `​// Notice we use "this" just as we used "he" in the example sentence earlier?:​`
+
+        `console.log(this.firstName + " " + this.lastName);`
+
+    `​// We could have also written this:​​`
+
+        `console.log(person.firstName + " " + person.lastName);`
+
+    `}`
+
+`}`
