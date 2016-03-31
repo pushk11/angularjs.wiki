@@ -2,10 +2,34 @@
 
 In ECMA Script 6, you will be able to set default values in function parameters like below, in ECMA Script 5, it was not available
 
+ECMA Script 6- Example
 `function f (x, y = 7, z = 42) `
 `{ `
   `return x + y + z `
 `}`
+
+ECMA Script 5- Example
+
+`function f (x, y, z) { `
+ `if (y === undefined) y = 7; `
+ `if (z === undefined) z = 42; `
+ `return x + y + z; `
+`};`
+
+# Arrow functions in ECMAScript 6
+
+* older way 
+
+`var a = function(x) { return x+5;}`
+
+* Arrow function ES6
+
+`var a = x => x+5;`
+
+[More on Arrow Functions](http://www.javascriptkit.com/javatutors/javascriptarrowfunctions2.shtml)
+Note: Arrow function code works in Firefox not in Chrome.
+
+http://es6-features.org/#DefaultParameterValues
 
 # Angularjs File Upload
 * You need to create a custom Angularjs Directive using Element Attribute like below.
@@ -184,19 +208,6 @@ In other words; a variable can be used before it has been declared.
 `// Method 2 - to access json object property`
 
 `alert(student["id"]);`
-
-# Arrow functions in ECMAScript 6
-
-* older way 
-
-`var a = function(x) { return x+5;}`
-
-* Arrow function ES6
-
-`var a = x => x+5;`
-
-[More on Arrow Functions](http://www.javascriptkit.com/javatutors/javascriptarrowfunctions2.shtml)
-Note: Arrow function code works in Firefox not in Chrome.
 
 # Local Storage
 
