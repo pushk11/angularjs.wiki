@@ -1,3 +1,12 @@
+#ECMA Script 6 - Default Values for Function Parameters
+
+In ECMA Script 6, you will be able to set default values in function parameters like below, in ECMA Script 5, it was not available
+
+`function f (x, y = 7, z = 42) `
+`{ `
+  `return x + y + z `
+`}`
+
 # Angularjs File Upload
 * You need to create a custom Angularjs Directive using Element Attribute like below.
 
